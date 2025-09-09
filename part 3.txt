@@ -1,0 +1,4 @@
+// Script básico para futuras animaciones o interacciones
+console.log("Lumeo listo para usar 🚀");
+
+// Aquí puedes agregar efectos 3D, animaciones, botones flotantes o integraciones futuras
